@@ -29,3 +29,7 @@ python3 scripts/sync.py --repo suz --check ../suz
 ```
 
 各リポジトリ固有の事項（`docs/releasing.md`、`docs/spec-writing.md` の正本一覧・規則 ID 接頭辞、`docs/development.md` のディレクトリ配置・固有ツールコマンド等）は、それぞれのリポジトリで管理する。
+
+## 共通部の記述方針
+
+`docs/spec-writing-common.md` と `docs/development-common.md` は、特定の言語に固有の語を避けて言語によらない語句で統一する（例：「言語構文」「不正な入力ソース」「設計文書」など）。リポジトリ固有の語・文書名・補足規則は、各リポジトリの `docs/spec-writing.md` / `docs/development.md` 側で読み替え・補足し、Suz・Rin の両方がこの共通部を参照する形に揃える。
