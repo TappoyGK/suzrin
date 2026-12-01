@@ -1,6 +1,6 @@
 # suzrin
 
-[Suz](https://github.com/TappoyGK/suz) と [Rin](https://github.com/TappoyGK/rin) で共有する運用文書・GitHub テンプレート・仕様執筆基準・開発規約の正本リポジトリである。
+[Suz](https://github.com/TappoyGK/suz)・[Rin](https://github.com/TappoyGK/rin)・[Ken](https://github.com/TappoyGK/ken) で共有する運用文書・GitHub テンプレート・仕様執筆基準・開発規約の正本リポジトリである。
 
 共通の運用ルールを変更するときは、必ずこのリポジトリを先に更新し、`scripts/sync.py` で各リポジトリへ反映する。
 
@@ -20,10 +20,12 @@
 
 ```sh
 # 同期（コピー）
+python3 scripts/sync.py --repo ken ../ken
 python3 scripts/sync.py --repo rin ../rin
 python3 scripts/sync.py --repo suz ../suz
 
 # 差分検査（正本と一致していなければ終了コード 1）
+python3 scripts/sync.py --repo ken --check ../ken
 python3 scripts/sync.py --repo rin --check ../rin
 python3 scripts/sync.py --repo suz --check ../suz
 ```

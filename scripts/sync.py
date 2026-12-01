@@ -20,6 +20,9 @@ SYNC_FILES = [
 ]
 
 REPO_VARS = {
+    "ken": {
+        "WIKI_URL": "https://github.com/TappoyGK/ken/wiki",
+    },
     "rin": {
         "WIKI_URL": "https://github.com/TappoyGK/rin/wiki",
     },
